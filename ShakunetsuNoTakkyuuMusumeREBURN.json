@@ -1,0 +1,33 @@
+{
+  "title": "Shakunetsu No Takkyuu Musume REBURN!!",
+  "description": "Sequel of Shakunetsu no Takkyuu Musume.\n\nThe world of middle school girls' ping pong enters an age of heated rivalry as the throne at its apex is surrendered...\n\nTsumujikaze Koyori, a girl who loves ping pong, has just transferred to Suzumegahara Middle School. Along with her friends who strive to be the national champions, can Koyori bring the winds of change to the school?!\n\nThe curtain is about to rise on a scorching hot tale of girls who love ping pong!",
+  "artist": "Asano Yagura",
+  "author": "Asano Yagura",
+  "cover": "https://cdn.imgchest.com/files/6de067b7de1b.jpg",
+  "chapters": {
+    "0": {
+      "title": "0",
+      "volume": "1",
+      "last_updated": "1784334890",
+      "groups": {
+        "pingpongscans": "/proxy/api/mangadex/chapter/c29c03d4-4b4f-43bd-b7ff-e15929d8adb1"
+      }
+    },
+    "1": {
+      "title": "1",
+      "volume": "1",
+      "last_updated": "1784335018",
+      "groups": {
+        "pingpongscans": "/proxy/api/mangadex/chapter/45bdd5f5-ee40-48c2-8cf9-698e476b06f2"
+      }
+    },
+    "2": {
+      "title": "2",
+      "volume": "1",
+      "last_updated": "1784335059",
+      "groups": {
+        "pingpongscans": "/proxy/api/mangadex/chapter/45bdd5f5-ee40-48c2-8cf9-698e476b06f2"
+      }
+    }
+  }
+}
