@@ -6,7 +6,7 @@
   "cover": "https://cdn.imgchest.com/files/6de067b7de1b.jpg",
   "chapters": {
     "0": {
-      "title": "0",
+      "title": "Miracle of Love",
       "volume": "1",
       "last_updated": "1784334890",
       "groups": {
@@ -14,7 +14,7 @@
       }
     },
     "1": {
-      "title": "1",
+      "title": "My Heart is Pounding Even More!!!",
       "volume": "1",
       "last_updated": "1784335018",
       "groups": {
@@ -22,11 +22,35 @@
       }
     },
     "2": {
-      "title": "2",
+      "title": "The City Tournament Begins",
       "volume": "1",
       "last_updated": "1784335059",
       "groups": {
         "pingpongscans": "/proxy/api/mangadex/chapter/45bdd5f5-ee40-48c2-8cf9-698e476b06f2"
+      }
+    },
+    "3": {
+      "title": "Outstanding Compatibility",
+      "volume": "1",
+      "last_updated": "1784335258",
+      "groups": {
+        "pingpongscans": "/proxy/api/mangadex/chapter/14d4adaf-c271-4786-b5fd-bbd6c171d673"
+      }
+    },
+    "4": {
+      "title": "Responding to Your Feelings",
+      "volume": "1",
+      "last_updated": "1784335346",
+      "groups": {
+        "pingpongscans": "/proxy/api/mangadex/chapter/1f222fcc-4beb-407e-90ee-92dd122015d6"
+      }
+    },
+    "5": {
+      "title": "Table Tennis Evolution",
+      "volume": "1",
+      "last_updated": "1784335411",
+      "groups": {
+        "pingpongscans": "/proxy/api/imgur/chapter/JVmtCQj"
       }
     }
   }
